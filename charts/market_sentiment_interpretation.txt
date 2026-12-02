@@ -1,1 +1,1 @@
-US market breadth: US Large Cap: trend 47% (neutral), momentum 90% (accelerating); US Mid-Cap: trend 42% (bearish), momentum 87% (accelerating); US Small-Cap: trend 36% (bearish), momentum 84% (accelerating).
+US market breadth: US Large Cap: trend 51% (neutral), momentum 85% (accelerating); US Mid-Cap: trend 46% (neutral), momentum 88% (accelerating); US Small-Cap: trend 38% (bearish), momentum 80% (accelerating).
