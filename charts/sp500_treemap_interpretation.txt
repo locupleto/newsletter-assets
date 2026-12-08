@@ -1,1 +1,1 @@
-S&P 500 breadth is mixed with 281 gainers vs 197 losers (59% positive). Average change: +0.01%. Strongest sector: Health Care (+1.61%). Weakest sector: Information Technology (-3.76%). Wide sector dispersion suggests rotation rather than broad risk-on/risk-off flow.
+S&P 500 breadth is broadly negative with 126 gainers vs 347 losers (27% positive). Average change: -1.00%. Strongest sector: Communication Services (+1.41%). Weakest sector: Consumer Discretionary (-2.61%). Wide sector dispersion suggests rotation rather than broad risk-on/risk-off flow.
