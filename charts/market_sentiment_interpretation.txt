@@ -1,1 +1,1 @@
-US market breadth: US Large Cap: trend 40% (bearish), momentum 14% (deteriorating); US Mid-Cap: trend 41% (bearish), momentum 16% (deteriorating); US Small-Cap: trend 30% (strongly bearish), momentum 19% (deteriorating).
+US market breadth: US Large Cap: trend 31% (bearish), momentum 13% (deteriorating); US Mid-Cap: trend 32% (bearish), momentum 14% (deteriorating); US Small-Cap: trend 25% (strongly bearish), momentum 16% (deteriorating). Both trend (29%) and momentum (14%) are weak — broad-based selling pressure across cap sizes.
