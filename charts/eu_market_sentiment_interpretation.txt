@@ -1,1 +1,1 @@
-European market breadth: FTSE 100: trend 48% (neutral), momentum 60% (improving); DAX / XETRA: trend 47% (neutral), momentum 55% (improving); OMX / Stockholm: trend 47% (neutral), momentum 51% (flat).
+European market breadth: FTSE 100: trend 55% (neutral), momentum 61% (improving); DAX / XETRA: trend 49% (neutral), momentum 55% (improving); OMX / Stockholm: trend 48% (neutral), momentum 51% (flat).
